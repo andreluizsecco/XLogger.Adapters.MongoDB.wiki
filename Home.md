@@ -1,6 +1,6 @@
-### Welcome to the XLogger.Adapters.MongoDB wiki!
+## What is XLogger.Adapters.MongoDB?
 
-#### XLogger adapter to write logs in the MongoDB database
+XLogger.Adapters.MongoDB is a [XLogger](https://github.com/andreluizsecco/XLogger) adapter to write logs in the MongoDB database.
 
 ## How to Use
 Check the our Wiki: [https://github.com/andreluizsecco/XLogger.Adapters.MongoDB/wiki/get-started](https://github.com/andreluizsecco/XLogger.Adapters.MongoDB/wiki/get-started)
