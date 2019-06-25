@@ -115,7 +115,7 @@ There are several ways to write the log, this will depend on the object you buil
 
 The default record looks like the json below.
 
-```json
+```
 
 {
   "DateTime": ISODate("2019-06-25T00:00:00.000Z"),
