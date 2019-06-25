@@ -92,7 +92,7 @@ namespace test
             WebHost.CreateDefaultBuilder(args)
                 .UseStartup<Startup>()
                 .UseXLogger(hub => {
-                    hub.AddConsole(config =>
+                    hub.AddMongoDB(config =>
                     {
                         config.LogLevel = LogLevel.Error;
                         config.OnDemand = false;
