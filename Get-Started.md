@@ -108,3 +108,26 @@ namespace test
 ### Writing logs
 
 To view some ways to write logs in ASP.NET Core, check [here](https://github.com/andreluizsecco/XLogger.AspNetCore/wiki/get-started#writing-logs-with-loggerhub).
+
+### Output
+
+There are several ways to write the log, this will depend on the object you build. If you wish, you can also rewrite the serializer.
+
+The default record looks like the json below.
+
+```json
+
+{
+  "DateTime": ISODate("2019-06-25T00:00:00.000Z"),
+  "LogLevel": "Information",
+  "Data": "Executed endpoint 'test.Controllers.HomeController.Index (test)'",
+  "Exception": {
+    "HResult": -2147467261,
+    "HelpLink": "https://helplink.com",
+    "Message": "Simulated error",
+    "Source": "test",
+    "StackTrace": "at test.Controllers.HomeController.Index() in c:\\Projects\\test\\Controllers\\HomeController.cs:line 23"
+  }
+}
+
+```
